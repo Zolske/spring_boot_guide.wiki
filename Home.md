@@ -13,5 +13,7 @@ It is an online tool where you choose the "dependencies", language (*Java, Kotli
 2. Download the zip file.
 3. Unzip the file and import it to your IDE.
 
-## Running the starter Project
-1. Go to `src/main/java/<PACKAGES>/<....Application.java>`
+## Running the starter Project (*with 'Web Server' dependency*) 
+1. Go to `src/main/java/<PACKAGES>/<....Application.java>` (*depends on package names*) and click on the **play** button. 
+2. The embedded server (*Tomcat*) should spin up and serve the application.  
+   `: Tomcat started on port 8080 (http) with context path '/'` (*console statement*)
