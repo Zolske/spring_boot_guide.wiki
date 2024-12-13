@@ -12,3 +12,6 @@ It is an online tool where you choose the "dependencies", language (*Java, Kotli
 1. Configure project at Spring Initializr website [start.spring.io/](https://start.spring.io/).
 2. Download the zip file.
 3. Unzip the file and import it to your IDE.
+
+## Running the starter Project
+1. Go to `src/main/java/<PACKAGES>/<....Application.java>`
