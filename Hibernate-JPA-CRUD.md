@@ -8,3 +8,4 @@ A framework for persisting (*saving*) Java objects in a database.
 
 ## Object-To-Relational Mapping (ORM)
 The developer defines mapping between Java classes and database table.
+![orm](https://github.com/Zolske/spring_boot_guide/blob/main/images/orm.webp)
