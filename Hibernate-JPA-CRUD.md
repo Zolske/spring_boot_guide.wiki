@@ -1,0 +1,10 @@
+# Hibernate JPA CRUD
+
+## What is Hibernate?
+A framework for persisting (*saving*) Java objects in a database.
+- Hibernate handles all the low-level SQL.
+- Minimizes the amount of JDBC code you have to develop.
+- Hibernate provides the Object-to-Relational Mapping (ORM).
+
+## Object-To-Relational Mapping (ORM)
+The developer defines mapping between Java classes and database table.
